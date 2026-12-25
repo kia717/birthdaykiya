@@ -6,12 +6,14 @@
     <meta name="theme-color" content="#fff1f6" />
     <meta
       name="description"
-      content="Halaman ulang tahun untuk Azkiya Maulida, 28 December."
+      content="Halaman ulang tahun animasi untuk Azkiya Maulida, 28 December."
     />
     <title>Happy Birthday Azkiya Maulida</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="background-confetti" id="confetti" aria-hidden="true"></div>
+    <div class="floating-hearts" id="hearts" aria-hidden="true"></div>
     <main class="birthday-card">
       <div class="image-frame">
         <img
@@ -21,15 +23,23 @@
           width="1254"
           height="1254"
         />
+        <span class="candle-glow candle-glow-one" aria-hidden="true"></span>
+        <span class="candle-glow candle-glow-two" aria-hidden="true"></span>
+        <span class="candle-glow candle-glow-three" aria-hidden="true"></span>
       </div>
       <section class="birthday-message" aria-labelledby="birthday-title">
         <p class="date">28 December</p>
         <h1 id="birthday-title">Happy Birthday, Azkiya Maulida!</h1>
-        <p>
+        <p class="wish">
           Semoga hari ini dipenuhi kebahagiaan, senyum, dan semua hal baik
           yang kamu impikan.
         </p>
+        <button class="celebrate-button" id="celebrate" type="button">
+          <span aria-hidden="true">🎉</span>
+          Rayakan lagi!
+        </button>
       </section>
     </main>
+    <script src="script.js"></script>
   </body>
 </html>
