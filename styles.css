@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #4a2942;
+  background: #fff1f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+  background: linear-gradient(145deg, #fff8fb 0%, #ffe3ef 50%, #e8f4ff 100%);
+}
+
+.birthday-card {
+  width: min(100%, 720px);
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 32px;
+  box-shadow: 0 24px 70px rgba(118, 62, 96, 0.16);
+}
+
+.image-frame {
+  background: #ffffff;
+}
+
+.birthday-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.birthday-message {
+  padding: 12px 32px 36px;
+  text-align: center;
+}
+
+.date {
+  margin: 0 0 8px;
+  color: #d34f88;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.birthday-message p:last-child {
+  max-width: 52ch;
+  margin: 16px auto 0;
+  color: #76586d;
+  line-height: 1.7;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .birthday-card {
+    border-radius: 24px;
+  }
+
+  .birthday-message {
+    padding: 8px 20px 28px;
+  }
+}
